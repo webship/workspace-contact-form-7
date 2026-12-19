@@ -1,0 +1,13 @@
+{
+  "--install --add-users --sample-forms` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-forms` من مجلد مواقع (dev, test, sandboxes, demos):",
+  "--run \"post list --post_type=wpcf7_contact_form\"`.": "--run \"post list --post_type=wpcf7_contact_form\"`.",
+  "` says what the forms hold; with `--add-users`, `--cancel-users`, `--sample-forms` or `--tidy` it changes them.": "` يخبر بما تحتويه النماذج؛ ومع `--add-users` أو `--cancel-users` أو `--sample-forms` أو `--tidy` يغيّرها.",
+  "` sets up webship-js with the Contact Form 7 step pack and the WordPress pack it extends; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Contact Form 7 وحزمة WordPress التي توسّعها؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-contact-form-7-project.sh": "`bash cmd-contact-form-7-project.sh",
+  "`bash cmd-tools-contact-form-7-forms.sh": "`bash cmd-tools-contact-form-7-forms.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh": "WP-CLI هي أداة إضافة WordPress: `bash cmd-tools-wordpress-cli.sh",
+  "Contact Form 7": "Contact Form 7",
+  "A builder for WordPress sites with the free Contact Form 7 plugin (the sample forms and the default accounts), and the tool of their forms": "منشئ لمواقع WordPress مع إضافة Contact Form 7 المجانية (النماذج النموذجية والحسابات الافتراضية)، وأداة نماذجها"
+}
