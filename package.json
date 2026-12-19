@@ -1,7 +1,9 @@
 {
   "name": "@webship.co/workspace-contact-form-7",
   "version": "1.0.0",
-  "description": "Contact Form 7 plugin for Webship Workspace. Work in progress.",
+  "description": "Contact Form 7 for Webship Workspace, on top of its WordPress plugin: the builder (`cmd-contact-form-7-project.sh`) in every sites folder, a WordPress site with the free Contact Form 7 plugin, the default accounts (administrator, editor, author), the sample forms (the plugin's first form and an event registration form with a field of each kind and its two mails, each on its page), the forms' tool (`cmd-tools-contact-form-7-forms.sh`), the Contact Form 7 step pack wired into the testing setup next to the WordPress one, and its AI items in their folders: two agents, a skill, a command and two prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
   "license": "ISC",
   "funding": {
     "type": "individual",
@@ -13,6 +15,96 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/webship/workspace-contact-form-7.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md",
+    "i18n"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "i18n": "node ${WORKSPACE_APP:-node_modules/@webship.co/workspace/core/workspace-app}/i18n-extract.mts --dir ."
+  },
+  "workspacePlugin": {
+    "name": "contact-form-7",
+    "label": "Contact Form 7",
+    "summary": "A builder for WordPress sites with the free Contact Form 7 plugin (the sample forms and the default accounts), and the tool of their forms",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "wordpress",
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-contact-form-7-project.sh",
+        "commands/cmd-tools-contact-form-7-forms.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-contact-form-7.sh"
+      ],
+      "args": [
+        "scripts/args/arg-contact-form-7.sh",
+        "scripts/args/arg-contact-form-7-forms.sh"
+      ],
+      "machine": [
+        "testing/forms.feature",
+        "scripts/form-site.php"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/contact-form-7-site-builder.md",
+        "ai/agents/contact-form-7-tester.md"
+      ],
+      "skills": [
+        "ai/skills/contact-form-7-scenarios"
+      ],
+      "commands": [
+        "ai/commands/contact-form-7-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/contact-form-7-build-and-test.md",
+        "ai/prompts/contact-form-7-mail-round.md"
+      ]
+    },
+    "features": [
+      "features/contact-form-7.feature"
+    ],
+    "translations": {
+      "ar": "i18n/ar.json"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.16",
+    "typescript": "^5.9.0"
   },
   "publishConfig": {
     "access": "public"

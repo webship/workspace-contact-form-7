@@ -1,0 +1,11 @@
+[
+  "--install --add-users --sample-forms` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"post list --post_type=wpcf7_contact_form\"`.",
+  "` says what the forms hold; with `--add-users`, `--cancel-users`, `--sample-forms` or `--tidy` it changes them.",
+  "` sets up webship-js with the Contact Form 7 step pack and the WordPress pack it extends; `--run` runs the suite.",
+  "`bash cmd-contact-form-7-project.sh",
+  "`bash cmd-tools-contact-form-7-forms.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh"
+]
